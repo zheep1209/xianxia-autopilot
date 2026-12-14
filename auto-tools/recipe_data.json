@@ -1,0 +1,1780 @@
+{
+  "mine_copper": {
+    "id": "mine_copper",
+    "name": "采掘赤铜矿",
+    "kind": "",
+    "skill": "mining",
+    "level": 1,
+    "inputs": {},
+    "outputs": {
+      "copper_ore": 1
+    }
+  },
+  "mine_tin": {
+    "id": "mine_tin",
+    "name": "采掘白锡矿",
+    "kind": "",
+    "skill": "mining",
+    "level": 1,
+    "inputs": {},
+    "outputs": {
+      "tin_ore": 1
+    }
+  },
+  "mine_iron": {
+    "id": "mine_iron",
+    "name": "采掘精铁矿",
+    "kind": "",
+    "skill": "mining",
+    "level": 15,
+    "inputs": {},
+    "outputs": {
+      "iron_ore": 1
+    }
+  },
+  "smelt_bronze": {
+    "id": "smelt_bronze",
+    "name": "熔炼青铜锭",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 1,
+    "inputs": {
+      "copper_ore": 1,
+      "tin_ore": 1
+    },
+    "outputs": {
+      "bronze_ingot": 1
+    }
+  },
+  "forge_bronze_pickaxe": {
+    "id": "forge_bronze_pickaxe",
+    "name": "锻造青铜矿镐",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 1,
+    "inputs": {
+      "bronze_ingot": 2,
+      "pine_log": 1
+    },
+    "outputs": {
+      "bronze_pickaxe": 1
+    }
+  },
+  "cut_pine": {
+    "id": "cut_pine",
+    "name": "采伐灵松木",
+    "kind": "",
+    "skill": "woodcutting",
+    "level": 1,
+    "inputs": {},
+    "outputs": {
+      "pine_log": 1
+    }
+  },
+  "cut_birch": {
+    "id": "cut_birch",
+    "name": "采伐灵桦木",
+    "kind": "",
+    "skill": "woodcutting",
+    "level": 15,
+    "inputs": {},
+    "outputs": {
+      "birch_log": 1
+    }
+  },
+  "forge_bronze_axe": {
+    "id": "forge_bronze_axe",
+    "name": "锻造青铜斧",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 1,
+    "inputs": {
+      "bronze_ingot": 2,
+      "pine_log": 1
+    },
+    "outputs": {
+      "bronze_axe": 1
+    }
+  },
+  "smelt_iron": {
+    "id": "smelt_iron",
+    "name": "熔炼铁锭",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 15,
+    "inputs": {
+      "iron_ore": 2
+    },
+    "outputs": {
+      "iron_ingot": 1
+    }
+  },
+  "forge_iron_pickaxe": {
+    "id": "forge_iron_pickaxe",
+    "name": "锻造铁矿镐",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 15,
+    "inputs": {
+      "iron_ingot": 2,
+      "birch_log": 1
+    },
+    "outputs": {
+      "iron_pickaxe": 1
+    }
+  },
+  "forge_iron_axe": {
+    "id": "forge_iron_axe",
+    "name": "锻造铁斧",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 15,
+    "inputs": {
+      "iron_ingot": 2,
+      "birch_log": 1
+    },
+    "outputs": {
+      "iron_axe": 1
+    }
+  },
+  "gather_spirit_grass": {
+    "id": "gather_spirit_grass",
+    "name": "采摘灵草",
+    "kind": "",
+    "skill": "herbalism",
+    "level": 1,
+    "inputs": {},
+    "outputs": {
+      "spirit_grass": 1
+    }
+  },
+  "gather_cloud_flower": {
+    "id": "gather_cloud_flower",
+    "name": "采摘云花",
+    "kind": "",
+    "skill": "herbalism",
+    "level": 15,
+    "inputs": {},
+    "outputs": {
+      "cloud_flower": 1
+    }
+  },
+  "fish_moon_lake": {
+    "id": "fish_moon_lake",
+    "name": "月泉湖垂钓",
+    "kind": "",
+    "skill": "fishing",
+    "level": 1,
+    "inputs": {},
+    "outputs": {
+      "crucian": 1
+    }
+  },
+  "forge_bronze_sickle": {
+    "id": "forge_bronze_sickle",
+    "name": "锻造青铜药镰",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 1,
+    "inputs": {
+      "bronze_ingot": 2,
+      "pine_log": 1
+    },
+    "outputs": {
+      "bronze_sickle": 1
+    }
+  },
+  "forge_bronze_rod": {
+    "id": "forge_bronze_rod",
+    "name": "锻造青铜钓竿",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 1,
+    "inputs": {
+      "bronze_ingot": 2,
+      "pine_log": 1
+    },
+    "outputs": {
+      "bronze_rod": 1
+    }
+  },
+  "forge_iron_sickle": {
+    "id": "forge_iron_sickle",
+    "name": "锻造铁药镰",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 15,
+    "inputs": {
+      "iron_ingot": 2,
+      "birch_log": 1
+    },
+    "outputs": {
+      "iron_sickle": 1
+    }
+  },
+  "forge_iron_rod": {
+    "id": "forge_iron_rod",
+    "name": "锻造铁钓竿",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 15,
+    "inputs": {
+      "iron_ingot": 2,
+      "birch_log": 1
+    },
+    "outputs": {
+      "iron_rod": 1
+    }
+  },
+  "cook_grilled_crucian": {
+    "id": "cook_grilled_crucian",
+    "name": "烹饪烤灵鲫",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 1,
+    "inputs": {
+      "crucian": 1
+    },
+    "outputs": {
+      "grilled_crucian": 1
+    }
+  },
+  "cook_spirit_carp_soup": {
+    "id": "cook_spirit_carp_soup",
+    "name": "烹饪灵鲤汤",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 15,
+    "inputs": {
+      "spirit_carp": 1,
+      "cloud_flower": 1
+    },
+    "outputs": {
+      "spirit_carp_soup": 1
+    }
+  },
+  "mine_darkiron": {
+    "id": "mine_darkiron",
+    "name": "采掘玄铁矿",
+    "kind": "",
+    "skill": "mining",
+    "level": 30,
+    "inputs": {},
+    "outputs": {
+      "darkiron_ore": 1
+    }
+  },
+  "cut_bamboo": {
+    "id": "cut_bamboo",
+    "name": "采伐青竹",
+    "kind": "",
+    "skill": "woodcutting",
+    "level": 30,
+    "inputs": {},
+    "outputs": {
+      "bamboo": 1
+    }
+  },
+  "gather_red_reishi": {
+    "id": "gather_red_reishi",
+    "name": "采摘赤芝",
+    "kind": "",
+    "skill": "herbalism",
+    "level": 30,
+    "inputs": {},
+    "outputs": {
+      "red_reishi": 1
+    }
+  },
+  "smelt_darkiron": {
+    "id": "smelt_darkiron",
+    "name": "熔炼玄铁锭",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 30,
+    "inputs": {
+      "darkiron_ore": 2,
+      "iron_ore": 1
+    },
+    "outputs": {
+      "darkiron_ingot": 1
+    }
+  },
+  "forge_darkiron_pickaxe": {
+    "id": "forge_darkiron_pickaxe",
+    "name": "锻造玄铁矿镐",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 30,
+    "inputs": {
+      "darkiron_ingot": 2,
+      "bamboo": 1
+    },
+    "outputs": {
+      "darkiron_pickaxe": 1
+    }
+  },
+  "forge_darkiron_axe": {
+    "id": "forge_darkiron_axe",
+    "name": "锻造玄铁斧",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 30,
+    "inputs": {
+      "darkiron_ingot": 2,
+      "bamboo": 1
+    },
+    "outputs": {
+      "darkiron_axe": 1
+    }
+  },
+  "forge_darkiron_sickle": {
+    "id": "forge_darkiron_sickle",
+    "name": "锻造玄铁药镰",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 30,
+    "inputs": {
+      "darkiron_ingot": 2,
+      "bamboo": 1
+    },
+    "outputs": {
+      "darkiron_sickle": 1
+    }
+  },
+  "forge_darkiron_rod": {
+    "id": "forge_darkiron_rod",
+    "name": "锻造玄铁钓竿",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 30,
+    "inputs": {
+      "darkiron_ingot": 2,
+      "bamboo": 1
+    },
+    "outputs": {
+      "darkiron_rod": 1
+    }
+  },
+  "cook_reishi_trout_soup": {
+    "id": "cook_reishi_trout_soup",
+    "name": "烹饪赤芝银鳟汤",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 30,
+    "inputs": {
+      "silver_trout": 1,
+      "red_reishi": 1
+    },
+    "outputs": {
+      "reishi_trout_soup": 1
+    }
+  },
+  "brew_qi_pill": {
+    "id": "brew_qi_pill",
+    "name": "炼制聚气丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 1,
+    "inputs": {
+      "spirit_grass": 2,
+      "pine_log": 2
+    },
+    "outputs": {
+      "qi_pill": 1
+    }
+  },
+  "brew_qi_advancement_pill": {
+    "id": "brew_qi_advancement_pill",
+    "name": "炼制炼气晋阶丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 1,
+    "inputs": {
+      "spirit_grass": 4,
+      "pine_log": 4
+    },
+    "outputs": {
+      "qi_advancement_pill": 1
+    }
+  },
+  "brew_essence_pill": {
+    "id": "brew_essence_pill",
+    "name": "炼制养元丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 15,
+    "inputs": {
+      "cloud_flower": 2,
+      "birch_log": 2
+    },
+    "outputs": {
+      "essence_pill": 1
+    }
+  },
+  "brew_zhuji_advancement_pill": {
+    "id": "brew_zhuji_advancement_pill",
+    "name": "炼制筑基晋阶丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 20,
+    "inputs": {
+      "cloud_flower": 6,
+      "birch_log": 4
+    },
+    "outputs": {
+      "zhuji_advancement_pill": 1
+    }
+  },
+  "brew_foundation_pill": {
+    "id": "brew_foundation_pill",
+    "name": "炼制筑基丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 25,
+    "inputs": {
+      "red_reishi": 3,
+      "cloud_flower": 6,
+      "spirit_beast_bone": 2,
+      "birch_log": 6
+    },
+    "outputs": {
+      "foundation_pill": 1
+    }
+  },
+  "brew_ningyuan_pill": {
+    "id": "brew_ningyuan_pill",
+    "name": "炼制凝元丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 45,
+    "inputs": {
+      "nineleaf_ginseng": 2,
+      "ancient_sandalwood": 2
+    },
+    "outputs": {
+      "ningyuan_pill": 1
+    }
+  },
+  "brew_jindan_advancement_pill": {
+    "id": "brew_jindan_advancement_pill",
+    "name": "炼制金丹晋阶丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 50,
+    "inputs": {
+      "nineleaf_ginseng": 6,
+      "ancient_sandalwood": 4
+    },
+    "outputs": {
+      "jindan_advancement_pill": 1
+    }
+  },
+  "brew_golden_core_pill": {
+    "id": "brew_golden_core_pill",
+    "name": "炼制金液还丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 55,
+    "inputs": {
+      "nineleaf_ginseng": 6,
+      "golden_plume": 2,
+      "magma_crystal": 1,
+      "ancient_beast_bone": 2,
+      "ancient_sandalwood": 6
+    },
+    "outputs": {
+      "golden_core_pill": 1
+    }
+  },
+  "brew_yangying_pill": {
+    "id": "brew_yangying_pill",
+    "name": "炼制养婴丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 60,
+    "inputs": {
+      "snow_lotus": 2,
+      "thunderstruck_wood": 2
+    },
+    "outputs": {
+      "yangying_pill": 1
+    }
+  },
+  "brew_yuanying_advancement_pill": {
+    "id": "brew_yuanying_advancement_pill",
+    "name": "炼制元婴晋阶丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 62,
+    "inputs": {
+      "snow_lotus": 6,
+      "thunderstruck_wood": 4
+    },
+    "outputs": {
+      "yuanying_advancement_pill": 1
+    }
+  },
+  "brew_nascent_soul_pill": {
+    "id": "brew_nascent_soul_pill",
+    "name": "炼制结婴丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 65,
+    "inputs": {
+      "snow_lotus": 6,
+      "nascent_essence": 2,
+      "cloud_thunder_horn": 1,
+      "cloud_beast_bone": 2,
+      "thunderstruck_wood": 6
+    },
+    "outputs": {
+      "nascent_soul_pill": 1
+    }
+  },
+  "brew_meridian_pill": {
+    "id": "brew_meridian_pill",
+    "name": "炼制洗经丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 30,
+    "inputs": {
+      "red_reishi": 7,
+      "spirit_beast_bone": 1,
+      "bamboo": 6
+    },
+    "outputs": {
+      "meridian_pill": 1
+    }
+  },
+  "brew_marrow_pill": {
+    "id": "brew_marrow_pill",
+    "name": "炼制洗髓丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 45,
+    "inputs": {
+      "nineleaf_ginseng": 14,
+      "ancient_beast_bone": 4,
+      "ancient_sandalwood": 6
+    },
+    "outputs": {
+      "marrow_pill": 1
+    }
+  },
+  "compost_residue_fertilizer": {
+    "id": "compost_residue_fertilizer",
+    "name": "丹渣制灵肥",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 1,
+    "inputs": {
+      "pill_residue": 3
+    },
+    "outputs": {
+      "quick_fertilizer": 2
+    }
+  },
+  "compost_quick_fertilizer": {
+    "id": "compost_quick_fertilizer",
+    "name": "制作速生灵肥",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 1,
+    "inputs": {
+      "beast_bone": 2,
+      "crucian": 2
+    },
+    "outputs": {
+      "quick_fertilizer": 2
+    }
+  },
+  "compost_rich_fertilizer": {
+    "id": "compost_rich_fertilizer",
+    "name": "制作丰收灵肥",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 30,
+    "inputs": {
+      "spirit_beast_bone": 1,
+      "silver_trout": 1
+    },
+    "outputs": {
+      "rich_fertilizer": 1
+    }
+  },
+  "compost_manure_fertilizer": {
+    "id": "compost_manure_fertilizer",
+    "name": "粪肥制灵肥",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 30,
+    "inputs": {
+      "manure": 3
+    },
+    "outputs": {
+      "rich_fertilizer": 1
+    }
+  },
+  "make_talisman_paper": {
+    "id": "make_talisman_paper",
+    "name": "制符纸",
+    "kind": "crafting",
+    "skill": "talismans",
+    "level": 1,
+    "inputs": {
+      "pine_log": 2
+    },
+    "outputs": {
+      "talisman_paper": 4
+    }
+  },
+  "draw_ward_cloud_thunder_horn": {
+    "id": "draw_ward_cloud_thunder_horn",
+    "name": "绘护器符·云雷角",
+    "kind": "crafting",
+    "skill": "talismans",
+    "level": 60,
+    "inputs": {
+      "talisman_paper": 2,
+      "cinnabar": 1,
+      "cloud_thunder_horn": 3
+    },
+    "outputs": {
+      "ward_talisman": 1
+    }
+  },
+  "draw_ward_cave_crystal": {
+    "id": "draw_ward_cave_crystal",
+    "name": "绘护器符·古洞玄晶",
+    "kind": "crafting",
+    "skill": "talismans",
+    "level": 60,
+    "inputs": {
+      "talisman_paper": 2,
+      "cinnabar": 1,
+      "cave_crystal": 3
+    },
+    "outputs": {
+      "ward_talisman": 1
+    }
+  },
+  "draw_appraisal_talisman": {
+    "id": "draw_appraisal_talisman",
+    "name": "绘制鉴宝符",
+    "kind": "crafting",
+    "skill": "talismans",
+    "level": 15,
+    "inputs": {
+      "talisman_paper": 2,
+      "cinnabar": 1
+    },
+    "outputs": {
+      "appraisal_talisman": 1
+    }
+  },
+  "rub_realm_pass_beiling": {
+    "id": "rub_realm_pass_beiling",
+    "name": "拓秘境令·北岭古洞",
+    "kind": "crafting",
+    "skill": "talismans",
+    "level": 1,
+    "inputs": {
+      "talisman_paper": 1
+    },
+    "outputs": {
+      "realm_pass_beiling": 1
+    }
+  },
+  "forge_bronze_spell_sword": {
+    "id": "forge_bronze_spell_sword",
+    "name": "锻造青铜法剑",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 1,
+    "inputs": {
+      "bronze_ingot": 3,
+      "pine_log": 1
+    },
+    "outputs": {
+      "bronze_spell_sword": 1
+    }
+  },
+  "forge_wood_spirit_staff": {
+    "id": "forge_wood_spirit_staff",
+    "name": "制作木灵杖",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 1,
+    "inputs": {
+      "pine_log": 3,
+      "bronze_ingot": 1
+    },
+    "outputs": {
+      "wood_spirit_staff": 1
+    }
+  },
+  "forge_bronze_guard": {
+    "id": "forge_bronze_guard",
+    "name": "锻造青铜护具",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 1,
+    "inputs": {
+      "bronze_ingot": 3
+    },
+    "outputs": {
+      "bronze_guard": 1
+    }
+  },
+  "forge_wood_charm": {
+    "id": "forge_wood_charm",
+    "name": "制作木护符",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 1,
+    "inputs": {
+      "pine_log": 2,
+      "bronze_ingot": 1
+    },
+    "outputs": {
+      "wood_charm": 1
+    }
+  },
+  "forge_beast_bone_charm": {
+    "id": "forge_beast_bone_charm",
+    "name": "制作兽骨坠",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 1,
+    "inputs": {
+      "beast_bone": 4,
+      "bronze_ingot": 1,
+      "pine_log": 1
+    },
+    "outputs": {
+      "beast_bone_charm": 1
+    }
+  },
+  "forge_iron_spell_sword": {
+    "id": "forge_iron_spell_sword",
+    "name": "锻造铁纹法剑",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 15,
+    "inputs": {
+      "iron_ingot": 3,
+      "birch_log": 1,
+      "fire_essence": 1
+    },
+    "outputs": {
+      "iron_spell_sword": 1
+    }
+  },
+  "forge_birch_spirit_staff": {
+    "id": "forge_birch_spirit_staff",
+    "name": "制作桦木灵杖",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 15,
+    "inputs": {
+      "birch_log": 3,
+      "iron_ingot": 1,
+      "metal_essence": 1
+    },
+    "outputs": {
+      "birch_spirit_staff": 1
+    }
+  },
+  "forge_iron_guard": {
+    "id": "forge_iron_guard",
+    "name": "锻造铁纹护甲",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 15,
+    "inputs": {
+      "iron_ingot": 4
+    },
+    "outputs": {
+      "iron_guard": 1
+    }
+  },
+  "forge_hard_bone_charm": {
+    "id": "forge_hard_bone_charm",
+    "name": "制作坚骨坠",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 15,
+    "inputs": {
+      "hard_beast_bone": 6,
+      "iron_ingot": 1,
+      "birch_log": 1
+    },
+    "outputs": {
+      "hard_bone_charm": 1
+    }
+  },
+  "forge_darkiron_spell_sword": {
+    "id": "forge_darkiron_spell_sword",
+    "name": "锻造玄铁法剑",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 30,
+    "inputs": {
+      "darkiron_ingot": 3,
+      "bamboo": 1,
+      "fire_essence": 2
+    },
+    "outputs": {
+      "darkiron_spell_sword": 1
+    }
+  },
+  "forge_bamboo_spirit_staff": {
+    "id": "forge_bamboo_spirit_staff",
+    "name": "制作青竹灵杖",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 30,
+    "inputs": {
+      "bamboo": 3,
+      "darkiron_ingot": 1,
+      "metal_essence": 2
+    },
+    "outputs": {
+      "bamboo_spirit_staff": 1
+    }
+  },
+  "forge_darkiron_guard": {
+    "id": "forge_darkiron_guard",
+    "name": "锻造玄铁护甲",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 30,
+    "inputs": {
+      "darkiron_ingot": 4
+    },
+    "outputs": {
+      "darkiron_guard": 1
+    }
+  },
+  "forge_spirit_bone_charm": {
+    "id": "forge_spirit_bone_charm",
+    "name": "制作灵骨坠",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 30,
+    "inputs": {
+      "spirit_beast_bone": 8,
+      "darkiron_ingot": 1,
+      "bamboo": 1
+    },
+    "outputs": {
+      "spirit_bone_charm": 1
+    }
+  },
+  "brew_health_pill": {
+    "id": "brew_health_pill",
+    "name": "炼制回春丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 1,
+    "inputs": {
+      "spirit_grass": 2,
+      "pine_log": 2
+    },
+    "outputs": {
+      "health_pill": 1
+    }
+  },
+  "brew_mana_pill": {
+    "id": "brew_mana_pill",
+    "name": "炼制回灵丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 1,
+    "inputs": {
+      "spirit_grass": 2,
+      "pine_log": 2
+    },
+    "outputs": {
+      "mana_pill": 1
+    }
+  },
+  "mine_purple_gold": {
+    "id": "mine_purple_gold",
+    "name": "采掘紫金矿",
+    "kind": "",
+    "skill": "mining",
+    "level": 45,
+    "inputs": {},
+    "outputs": {
+      "purple_gold_ore": 1
+    }
+  },
+  "cut_ancient_sandalwood": {
+    "id": "cut_ancient_sandalwood",
+    "name": "采伐古檀木",
+    "kind": "",
+    "skill": "woodcutting",
+    "level": 45,
+    "inputs": {},
+    "outputs": {
+      "ancient_sandalwood": 1
+    }
+  },
+  "gather_nineleaf_ginseng": {
+    "id": "gather_nineleaf_ginseng",
+    "name": "采挖九叶参",
+    "kind": "",
+    "skill": "herbalism",
+    "level": 45,
+    "inputs": {},
+    "outputs": {
+      "nineleaf_ginseng": 1
+    }
+  },
+  "fish_ancient_pool": {
+    "id": "fish_ancient_pool",
+    "name": "若木深潭垂钓",
+    "kind": "",
+    "skill": "fishing",
+    "level": 45,
+    "inputs": {},
+    "outputs": {
+      "inkscale_fish": 1
+    }
+  },
+  "mine_geng_gold": {
+    "id": "mine_geng_gold",
+    "name": "采掘庚金矿",
+    "kind": "",
+    "skill": "mining",
+    "level": 60,
+    "inputs": {},
+    "outputs": {
+      "geng_gold_ore": 1
+    }
+  },
+  "cut_thunderstruck_wood": {
+    "id": "cut_thunderstruck_wood",
+    "name": "采伐雷击木",
+    "kind": "",
+    "skill": "woodcutting",
+    "level": 60,
+    "inputs": {},
+    "outputs": {
+      "thunderstruck_wood": 1
+    }
+  },
+  "gather_snow_lotus": {
+    "id": "gather_snow_lotus",
+    "name": "采摘雪莲",
+    "kind": "",
+    "skill": "herbalism",
+    "level": 60,
+    "inputs": {},
+    "outputs": {
+      "snow_lotus": 1
+    }
+  },
+  "fish_cloud_pool": {
+    "id": "fish_cloud_pool",
+    "name": "云池垂钓",
+    "kind": "",
+    "skill": "fishing",
+    "level": 60,
+    "inputs": {},
+    "outputs": {
+      "cloud_scale_fish": 1
+    }
+  },
+  "mine_xuanming": {
+    "id": "mine_xuanming",
+    "name": "采掘玄冥星铁矿",
+    "kind": "",
+    "skill": "mining",
+    "level": 70,
+    "inputs": {},
+    "outputs": {
+      "xuanming_ore": 1
+    }
+  },
+  "cut_jianmu_wood": {
+    "id": "cut_jianmu_wood",
+    "name": "采伐建木神檀",
+    "kind": "",
+    "skill": "woodcutting",
+    "level": 70,
+    "inputs": {},
+    "outputs": {
+      "jianmu_wood": 1
+    }
+  },
+  "gather_taixu_lingzhi": {
+    "id": "gather_taixu_lingzhi",
+    "name": "采摘太虚灵芝",
+    "kind": "",
+    "skill": "herbalism",
+    "level": 70,
+    "inputs": {},
+    "outputs": {
+      "taixu_lingzhi": 1
+    }
+  },
+  "fish_beiming_abyss": {
+    "id": "fish_beiming_abyss",
+    "name": "北冥玄渊垂钓",
+    "kind": "",
+    "skill": "fishing",
+    "level": 70,
+    "inputs": {},
+    "outputs": {
+      "xuanming_dragon_fish": 1
+    }
+  },
+  "smelt_xuanming": {
+    "id": "smelt_xuanming",
+    "name": "熔炼玄冥星铁锭",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 70,
+    "inputs": {
+      "xuanming_ore": 2,
+      "geng_gold_ore": 1,
+      "jianmu_wood": 1
+    },
+    "outputs": {
+      "xuanming_ingot": 1
+    }
+  },
+  "smelt_geng_gold": {
+    "id": "smelt_geng_gold",
+    "name": "熔炼庚金锭",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 60,
+    "inputs": {
+      "geng_gold_ore": 2,
+      "purple_gold_ore": 1,
+      "thunderstruck_wood": 1
+    },
+    "outputs": {
+      "geng_gold_ingot": 1
+    }
+  },
+  "smelt_purple_gold": {
+    "id": "smelt_purple_gold",
+    "name": "熔炼紫金锭",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 45,
+    "inputs": {
+      "purple_gold_ore": 2,
+      "darkiron_ore": 1
+    },
+    "outputs": {
+      "purple_gold_ingot": 1
+    }
+  },
+  "forge_purple_gold_pickaxe": {
+    "id": "forge_purple_gold_pickaxe",
+    "name": "锻造紫金矿镐",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 45,
+    "inputs": {
+      "purple_gold_ingot": 2,
+      "ancient_sandalwood": 1
+    },
+    "outputs": {
+      "purple_gold_pickaxe": 1
+    }
+  },
+  "forge_purple_gold_axe": {
+    "id": "forge_purple_gold_axe",
+    "name": "锻造紫金斧",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 45,
+    "inputs": {
+      "purple_gold_ingot": 2,
+      "ancient_sandalwood": 1
+    },
+    "outputs": {
+      "purple_gold_axe": 1
+    }
+  },
+  "forge_purple_gold_sickle": {
+    "id": "forge_purple_gold_sickle",
+    "name": "锻造紫金药镰",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 45,
+    "inputs": {
+      "purple_gold_ingot": 2,
+      "ancient_sandalwood": 1
+    },
+    "outputs": {
+      "purple_gold_sickle": 1
+    }
+  },
+  "forge_purple_gold_rod": {
+    "id": "forge_purple_gold_rod",
+    "name": "锻造紫金钓竿",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 45,
+    "inputs": {
+      "purple_gold_ingot": 2,
+      "ancient_sandalwood": 1
+    },
+    "outputs": {
+      "purple_gold_rod": 1
+    }
+  },
+  "forge_purple_gold_spell_sword": {
+    "id": "forge_purple_gold_spell_sword",
+    "name": "锻造紫金法剑",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 45,
+    "inputs": {
+      "purple_gold_ingot": 3,
+      "ancient_sandalwood": 1,
+      "fire_essence": 3
+    },
+    "outputs": {
+      "purple_gold_spell_sword": 1
+    }
+  },
+  "forge_sandalwood_spirit_staff": {
+    "id": "forge_sandalwood_spirit_staff",
+    "name": "制作檀木灵杖",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 45,
+    "inputs": {
+      "ancient_sandalwood": 3,
+      "purple_gold_ingot": 1,
+      "metal_essence": 3
+    },
+    "outputs": {
+      "sandalwood_spirit_staff": 1
+    }
+  },
+  "forge_purple_gold_guard": {
+    "id": "forge_purple_gold_guard",
+    "name": "锻造紫金护甲",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 45,
+    "inputs": {
+      "purple_gold_ingot": 4
+    },
+    "outputs": {
+      "purple_gold_guard": 1
+    }
+  },
+  "forge_ancient_bone_charm": {
+    "id": "forge_ancient_bone_charm",
+    "name": "制作古兽骨符",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 45,
+    "inputs": {
+      "ancient_beast_bone": 8,
+      "purple_gold_ingot": 1,
+      "ancient_sandalwood": 1
+    },
+    "outputs": {
+      "ancient_bone_charm": 1
+    }
+  },
+  "forge_geng_gold_spell_sword": {
+    "id": "forge_geng_gold_spell_sword",
+    "name": "锻造庚金法剑",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 60,
+    "inputs": {
+      "geng_gold_ingot": 3,
+      "thunderstruck_wood": 1,
+      "fire_essence": 4
+    },
+    "outputs": {
+      "geng_gold_spell_sword": 1
+    }
+  },
+  "forge_thunder_wood_staff": {
+    "id": "forge_thunder_wood_staff",
+    "name": "制作雷木灵杖",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 60,
+    "inputs": {
+      "thunderstruck_wood": 3,
+      "geng_gold_ingot": 1,
+      "metal_essence": 4
+    },
+    "outputs": {
+      "thunder_wood_staff": 1
+    }
+  },
+  "forge_geng_gold_guard": {
+    "id": "forge_geng_gold_guard",
+    "name": "锻造庚金护甲",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 60,
+    "inputs": {
+      "geng_gold_ingot": 4
+    },
+    "outputs": {
+      "geng_gold_guard": 1
+    }
+  },
+  "forge_cloud_bone_charm": {
+    "id": "forge_cloud_bone_charm",
+    "name": "制作云兽骨符",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 60,
+    "inputs": {
+      "cloud_beast_bone": 8,
+      "geng_gold_ingot": 1,
+      "thunderstruck_wood": 1
+    },
+    "outputs": {
+      "cloud_bone_charm": 1
+    }
+  },
+  "forge_xuanming_spell_sword": {
+    "id": "forge_xuanming_spell_sword",
+    "name": "锻造玄冥法剑",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 70,
+    "inputs": {
+      "xuanming_ingot": 3,
+      "jianmu_wood": 1,
+      "fire_essence": 5
+    },
+    "outputs": {
+      "xuanming_spell_sword": 1
+    }
+  },
+  "forge_jianmu_staff": {
+    "id": "forge_jianmu_staff",
+    "name": "制作建木灵杖",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 70,
+    "inputs": {
+      "jianmu_wood": 3,
+      "xuanming_ingot": 1,
+      "metal_essence": 5
+    },
+    "outputs": {
+      "jianmu_staff": 1
+    }
+  },
+  "forge_xuanming_guard": {
+    "id": "forge_xuanming_guard",
+    "name": "锻造玄冥护甲",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 70,
+    "inputs": {
+      "xuanming_ingot": 4
+    },
+    "outputs": {
+      "xuanming_guard": 1
+    }
+  },
+  "forge_primal_bone_charm": {
+    "id": "forge_primal_bone_charm",
+    "name": "制作荒兽骨符",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 70,
+    "inputs": {
+      "primal_beast_bone": 8,
+      "xuanming_ingot": 1,
+      "jianmu_wood": 1
+    },
+    "outputs": {
+      "primal_bone_charm": 1
+    }
+  },
+  "cook_ginseng_inkscale_soup": {
+    "id": "cook_ginseng_inkscale_soup",
+    "name": "烹饪参鳞鱼羹",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 45,
+    "inputs": {
+      "inkscale_fish": 1,
+      "nineleaf_ginseng": 1
+    },
+    "outputs": {
+      "ginseng_inkscale_soup": 1
+    }
+  },
+  "cook_cloud_fish_lotus_soup": {
+    "id": "cook_cloud_fish_lotus_soup",
+    "name": "烹饪云鳞鱼羹",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 60,
+    "inputs": {
+      "cloud_scale_fish": 1,
+      "snow_lotus": 1
+    },
+    "outputs": {
+      "cloud_fish_lotus_soup": 1
+    }
+  },
+  "cook_bone_crucian_broth": {
+    "id": "cook_bone_crucian_broth",
+    "name": "烹饪骨汤灵鲫",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 1,
+    "inputs": {
+      "crucian": 1,
+      "beast_bone": 1
+    },
+    "outputs": {
+      "bone_crucian_broth": 1
+    }
+  },
+  "cook_hardbone_carp_soup": {
+    "id": "cook_hardbone_carp_soup",
+    "name": "烹饪硬骨灵鲤汤",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 15,
+    "inputs": {
+      "spirit_carp": 1,
+      "hard_beast_bone": 1
+    },
+    "outputs": {
+      "hardbone_carp_soup": 1
+    }
+  },
+  "cook_grass_carp_congee": {
+    "id": "cook_grass_carp_congee",
+    "name": "烹饪灵草鲤鱼粥",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 15,
+    "inputs": {
+      "spirit_carp": 1,
+      "spirit_grass": 2
+    },
+    "outputs": {
+      "grass_carp_congee": 1
+    }
+  },
+  "cook_spiritbone_trout_stew": {
+    "id": "cook_spiritbone_trout_stew",
+    "name": "烹饪灵骨银鳟羹",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 30,
+    "inputs": {
+      "silver_trout": 1,
+      "spirit_beast_bone": 1
+    },
+    "outputs": {
+      "spiritbone_trout_stew": 1
+    }
+  },
+  "cook_cloud_trout_congee": {
+    "id": "cook_cloud_trout_congee",
+    "name": "烹饪云花银鳟粥",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 30,
+    "inputs": {
+      "silver_trout": 1,
+      "cloud_flower": 2
+    },
+    "outputs": {
+      "cloud_trout_congee": 1
+    }
+  },
+  "cook_ancientbone_inkscale_stew": {
+    "id": "cook_ancientbone_inkscale_stew",
+    "name": "烹饪古骨墨鳞羹",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 45,
+    "inputs": {
+      "inkscale_fish": 1,
+      "ancient_beast_bone": 1
+    },
+    "outputs": {
+      "ancientbone_inkscale_stew": 1
+    }
+  },
+  "cook_reishi_inkscale_congee": {
+    "id": "cook_reishi_inkscale_congee",
+    "name": "烹饪赤芝墨鳞粥",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 45,
+    "inputs": {
+      "inkscale_fish": 1,
+      "red_reishi": 2
+    },
+    "outputs": {
+      "reishi_inkscale_congee": 1
+    }
+  },
+  "brew_red_reishi_health_pill": {
+    "id": "brew_red_reishi_health_pill",
+    "name": "炼制赤芝回春丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 30,
+    "inputs": {
+      "red_reishi": 2,
+      "bamboo": 3
+    },
+    "outputs": {
+      "red_reishi_health_pill": 1
+    }
+  },
+  "brew_red_reishi_mana_pill": {
+    "id": "brew_red_reishi_mana_pill",
+    "name": "炼制赤芝回灵丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 30,
+    "inputs": {
+      "red_reishi": 2,
+      "bamboo": 3
+    },
+    "outputs": {
+      "red_reishi_mana_pill": 1
+    }
+  },
+  "brew_foundation_health_pill": {
+    "id": "brew_foundation_health_pill",
+    "name": "炼制筑基回春丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 45,
+    "inputs": {
+      "nineleaf_ginseng": 2,
+      "ancient_beast_bone": 1,
+      "ancient_sandalwood": 2
+    },
+    "outputs": {
+      "foundation_health_pill": 3
+    }
+  },
+  "brew_spirit_gathering_pill": {
+    "id": "brew_spirit_gathering_pill",
+    "name": "炼制筑基回灵丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 45,
+    "inputs": {
+      "nineleaf_ginseng": 2,
+      "ancient_sandalwood": 2
+    },
+    "outputs": {
+      "spirit_gathering_pill": 3
+    }
+  },
+  "brew_golden_core_health_pill": {
+    "id": "brew_golden_core_health_pill",
+    "name": "炼制金丹回春丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 60,
+    "inputs": {
+      "snow_lotus": 2,
+      "cloud_beast_bone": 1,
+      "thunderstruck_wood": 2
+    },
+    "outputs": {
+      "golden_core_health_pill": 3
+    }
+  },
+  "brew_golden_core_mana_pill": {
+    "id": "brew_golden_core_mana_pill",
+    "name": "炼制金丹回灵丹",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 60,
+    "inputs": {
+      "snow_lotus": 2,
+      "thunderstruck_wood": 2
+    },
+    "outputs": {
+      "golden_core_mana_pill": 3
+    }
+  },
+  "forge_sect_token": {
+    "id": "forge_sect_token",
+    "name": "铸宗门令",
+    "kind": "crafting",
+    "skill": "smithing",
+    "level": 15,
+    "inputs": {
+      "iron_ingot": 8,
+      "spirit_carp_soup": 6,
+      "spirit_grass": 8
+    },
+    "outputs": {
+      "sect_token": 1
+    }
+  },
+  "cook_bran_bait": {
+    "id": "cook_bran_bait",
+    "name": "调制糠饵",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 1,
+    "inputs": {
+      "spirit_grass": 2
+    },
+    "outputs": {
+      "bran_bait": 4
+    }
+  },
+  "cook_shrimp_bait": {
+    "id": "cook_shrimp_bait",
+    "name": "调制虾饵",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 10,
+    "inputs": {
+      "green_shrimp": 2
+    },
+    "outputs": {
+      "shrimp_bait": 4
+    }
+  },
+  "cook_meat_bait": {
+    "id": "cook_meat_bait",
+    "name": "调制肉饵",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 5,
+    "inputs": {
+      "beast_meat": 1
+    },
+    "outputs": {
+      "meat_bait": 4
+    }
+  },
+  "cook_cloudbone_cloudscale_stew": {
+    "id": "cook_cloudbone_cloudscale_stew",
+    "name": "烹饪云骨云鳞羹",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 60,
+    "inputs": {
+      "cloud_scale_fish": 1,
+      "cloud_beast_bone": 1
+    },
+    "outputs": {
+      "cloudbone_cloudscale_stew": 1
+    }
+  },
+  "cook_lotus_cloudscale_congee": {
+    "id": "cook_lotus_cloudscale_congee",
+    "name": "烹饪雪莲云鳞粥",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 60,
+    "inputs": {
+      "cloud_scale_fish": 1,
+      "snow_lotus": 2
+    },
+    "outputs": {
+      "lotus_cloudscale_congee": 1
+    }
+  },
+  "fish_creek_shoal": {
+    "id": "fish_creek_shoal",
+    "name": "西溪石滩垂钓",
+    "kind": "",
+    "skill": "fishing",
+    "level": 15,
+    "inputs": {},
+    "outputs": {
+      "creek_barbel": 1
+    }
+  },
+  "fish_marsh_reeds": {
+    "id": "fish_marsh_reeds",
+    "name": "沼泽芦荡垂钓",
+    "kind": "",
+    "skill": "fishing",
+    "level": 30,
+    "inputs": {},
+    "outputs": {
+      "reed_bream": 1
+    }
+  },
+  "fish_snow_brook": {
+    "id": "fish_snow_brook",
+    "name": "古林雪涧垂钓",
+    "kind": "crafting",
+    "skill": "fishing",
+    "level": 45,
+    "inputs": {},
+    "outputs": {
+      "lenok": 1
+    }
+  },
+  "brew_pest_powder": {
+    "id": "brew_pest_powder",
+    "name": "炼驱虫散",
+    "kind": "crafting",
+    "skill": "alchemy",
+    "level": 15,
+    "inputs": {
+      "spirit_grass": 10,
+      "cloud_flower": 4
+    },
+    "outputs": {
+      "pest_powder": 1
+    }
+  },
+  "draw_return_talisman": {
+    "id": "draw_return_talisman",
+    "name": "绘制回城符",
+    "kind": "crafting",
+    "skill": "talismans",
+    "level": 20,
+    "inputs": {
+      "talisman_paper": 2,
+      "cinnabar": 1
+    },
+    "outputs": {
+      "return_talisman": 2
+    }
+  },
+  "draw_swift_talisman_1": {
+    "id": "draw_swift_talisman_1",
+    "name": "绘制疾行符",
+    "kind": "crafting",
+    "skill": "talismans",
+    "level": 30,
+    "inputs": {
+      "talisman_paper": 2,
+      "cinnabar": 1,
+      "wood_essence": 1
+    },
+    "outputs": {
+      "swift_talisman_1": 2
+    }
+  },
+  "draw_blink_talisman": {
+    "id": "draw_blink_talisman",
+    "name": "绘制缩地符",
+    "kind": "crafting",
+    "skill": "talismans",
+    "level": 45,
+    "inputs": {
+      "talisman_paper": 4,
+      "cinnabar": 2,
+      "earth_essence": 1
+    },
+    "outputs": {
+      "blink_talisman": 2
+    }
+  },
+  "draw_swift_talisman_2": {
+    "id": "draw_swift_talisman_2",
+    "name": "绘制神行符",
+    "kind": "crafting",
+    "skill": "talismans",
+    "level": 55,
+    "inputs": {
+      "talisman_paper": 4,
+      "cinnabar": 2,
+      "metal_essence": 1,
+      "wood_essence": 1
+    },
+    "outputs": {
+      "swift_talisman_2": 2
+    }
+  },
+  "cook_light_step_dish_1": {
+    "id": "cook_light_step_dish_1",
+    "name": "烹饪清风鱼脍",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 30,
+    "inputs": {
+      "silver_trout": 1,
+      "red_reishi": 1
+    },
+    "outputs": {
+      "light_step_dish_1": 1
+    }
+  },
+  "cook_light_step_dish_2": {
+    "id": "cook_light_step_dish_2",
+    "name": "烹饪踏云灵羹",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 60,
+    "inputs": {
+      "cloud_scale_fish": 1,
+      "snow_lotus": 1
+    },
+    "outputs": {
+      "light_step_dish_2": 1
+    }
+  },
+  "cook_qi_nurture_custard": {
+    "id": "cook_qi_nurture_custard",
+    "name": "烹饪养气蛋羹",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 30,
+    "inputs": {
+      "red_reishi": 1,
+      "silkie_egg": 2
+    },
+    "outputs": {
+      "qi_nurture_custard": 1
+    }
+  },
+  "cook_qi_nurture_congee": {
+    "id": "cook_qi_nurture_congee",
+    "name": "烹饪养气乳粥",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 45,
+    "inputs": {
+      "nineleaf_ginseng": 1,
+      "deer_milk": 2
+    },
+    "outputs": {
+      "qi_nurture_congee": 1
+    }
+  },
+  "cook_qi_nurture_broth": {
+    "id": "cook_qi_nurture_broth",
+    "name": "烹饪养气雪羹",
+    "kind": "crafting",
+    "skill": "cooking",
+    "level": 60,
+    "inputs": {
+      "snow_lotus": 1,
+      "yak_milk": 2
+    },
+    "outputs": {
+      "qi_nurture_broth": 1
+    }
+  }
+}

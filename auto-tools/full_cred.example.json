@@ -1,0 +1,9 @@
+{
+  "username": "<你的账号>",
+  "device": "<设备 ID，与申请 token 时一致>",
+  "token": "<登录 token>",
+  "account": {
+    "id": 0,
+    "name": "<账号名>"
+  }
+}

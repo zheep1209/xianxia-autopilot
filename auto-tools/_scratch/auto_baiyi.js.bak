@@ -1,0 +1,143 @@
+'use strict';
+// =============================================================================
+// auto_baiyi.js — 自动百艺：任务优先 → 一产 > 二产 > 三产，同类聚堆，一次排完
+// -----------------------------------------------------------------------------
+// 核心：用 queue_add 把多门百艺一次性排进日程队列，服务端自动依次执行
+//       （走位、满袋回仓服务端免费衔接、离线也做）。工位空闲时第一项用 start。
+//
+// 职责边界（重要）：
+//   任务（每日历练/周常）进度必须由 quest_start 推进——它会自动转专属工作、达标自动停、
+//   自动领奖（见 auto_daily_quest.js:49）。普通 start/queue_add 同 workId 不会推进任务进度。
+//   因此本脚本只管「练级队列」，任务优先这件事交给 daily 一键链（首步 auto_daily_quest.js）。
+//   检测到有待做任务时打印提示，避免练级队列占死工位挡住任务。
+//
+// 练级优先级：
+//   1) 一产：采药 > 钓鱼 > 伐木 > 采矿（同类资源点聚堆）
+//   2) 二产：炼丹（修为命脉，按灵草/灵松木/丹药额度动态定量）
+//   3) 三产：只留顺手铸锭——锻造等级 < 30 且矿石有盈余才排；丝线/符纸/装备锻造永不进队列
+//
+// 数量策略：练级类给中等定量（宁可少排不多排，排太多卡满仓反而浪费）。
+// 用法： node auto_baiyi.js [--dry]
+// =============================================================================
+process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
+const { GameClient, DRY_RUN, count } = require('./game_client.js');
+
+// ---- 经验 → 等级（codex:1046-1050：升2级需100，99级前每级约+12%，99级后+14.5%）----
+function expToLevel(exp) {
+  if (!exp || exp < 100) return 1;
+  let lv = 1, need = 100, cum = 0;
+  while (lv < 99 && exp >= cum + need) { cum += need; lv++; need = Math.ceil(need * 1.12); }
+  if (lv >= 99) {
+    let post = Math.max(1, Math.round(cum * 0.1));
+    while (exp >= cum + post) { cum += post; lv++; post = Math.ceil(post * 1.145); }
+  }
+  return lv;
+}
+
+// ---- 工作 ID → 技能 key（判断等级门槛 / 归类）----
+function workSkill(w) {
+  if (/^gather_/.test(w)) return 'herbalism';
+  if (/^cut_/.test(w)) return 'woodcutting';
+  if (/^mine_/.test(w)) return 'mining';
+  if (/^fish_/.test(w)) return 'fishing';
+  if (/^brew_/.test(w)) return 'alchemy';
+  if (/^cook_/.test(w)) return 'cooking';
+  if (/^smelt_|^forge_/.test(w)) return 'smithing';
+  if (/^make_talisman|^draw_/.test(w)) return 'talismans';
+  if (/^enhance_/.test(w)) return 'enhancing';
+  if (/^craft_/.test(w)) return 'crafting';
+  if (/^plant_|^harvest_/.test(w)) return 'farming';
+  return null;
+}
+
+// 有等级/境界门槛的工作：技能经验换算等级 < 门槛就不排
+const MIN_SKILL_LV = {
+  gather_cloud_flower: 15, cut_birch: 15, mine_iron: 15,
+  fish_ancient_pool: 15, smelt_iron: 15,
+};
+
+// ---- 一产队列：采药 > 钓鱼 > 伐木 > 采矿（同类聚堆，高阶在前）----
+const TIER1 = [
+  { workId:'gather_cloud_flower', qty:50 }, { workId:'gather_spirit_grass', qty:50 },
+  { workId:'fish_ancient_pool',   qty:35 }, { workId:'fish_moon_lake',       qty:35 },
+  { workId:'cut_birch',           qty:50 }, { workId:'cut_pine',             qty:50 },
+  { workId:'mine_iron',           qty:35 }, { workId:'mine_copper',          qty:35 },
+  { workId:'mine_tin',            qty:35 },
+];
+
+const log = (...a) => console.log(...a);
+
+// ---- 构建队列 ----
+function buildQueue(cli) {
+  const s = cli.save;
+  const lv = k => expToLevel((s.skills || {})[k] || 0);
+  const q = []; // {workId, qty, label, tier}
+
+  // 任务提示：任务进度靠 quest_start（daily 链首步 auto_daily_quest.js 负责），
+  // 本脚本的普通队列不推进任务；有待做任务就提示先跑「一键清日常」。
+  let pendingQuests = 0;
+  for (const g of ['daily', 'weekly']) {
+    for (const e of ((s.quests?.[g]?.entries) || [])) {
+      if (e.rewarded) continue;
+      if ((e.progress ?? 0) < (e.target ?? 0)) pendingQuests++;
+    }
+  }
+  if (pendingQuests > 0)
+    log(`⚠️ 检测到 ${pendingQuests} 项待做历练/周常——它们的进度靠 quest_start 推进，请先点「一键清日常」；练级队列不会推进任务进度。`);
+
+  // 1) 一产：等级门槛过滤后按优先级入队
+  for (const w of TIER1) {
+    const need = MIN_SKILL_LV[w.workId];
+    if (need && lv(workSkill(w.workId)) < need) continue;
+    q.push({ ...w, label:`一产:${w.workId}`, tier:1 });
+  }
+
+  // 2) 二产：炼丹（修为命脉）——按灵草/灵松木库存 + 剩余丹药额度定量
+  const grass = count(s, 'spirit_grass'), pine = count(s, 'pine_log');
+  let half = s.pillAllowance?.halfUnits ?? 0;
+  const DAY = 864e5, EE = 108e5, today = Math.floor(((cli.serverTime || Date.now()) + EE) / DAY);
+  const diff = Math.max(0, today - (s.pillAllowance?.day ?? 0));
+  if (diff > 0) half = Math.max(half, Math.min(300, half + Math.min(3, diff) * 100));
+  const quota = Math.floor(half / 2);
+  const brewBatches = Math.min(quota, Math.floor(grass / 2), Math.floor(pine / 3), 30);
+  if (brewBatches > 0) q.push({ workId:'brew_qi_pill', qty:brewBatches, label:`二产:炼丹×${brewBatches}(额度${quota})`, tier:2 });
+
+  // 3) 三产：只留铸锭——锻造等级<30 且矿石有盈余（铜+锡>20）才排；丝线/符纸/装备锻造永不入队
+  const smithLv = lv('smithing');
+  const ore = count(s, 'copper_ore') + count(s, 'tin_ore');
+  if (smithLv < 30 && ore > 20) {
+    const batches = Math.min(20, count(s, 'copper_ore'), count(s, 'tin_ore'));
+    if (batches > 0) q.push({ workId:'smelt_bronze', qty:batches, label:`三产:铸锭×${batches}(锻造${smithLv}级)`, tier:3 });
+  }
+  return q;
+}
+
+(async () => {
+  const cli = new GameClient();
+  await cli.connect();
+  if (!await cli.waitSave(30000)) { log('未收到存档，退出'); cli.close(); return; }
+
+  const q = buildQueue(cli);
+  const tierName = {1:'一产',2:'二产',3:'三产'};
+  log(`\n百艺练级队列（共 ${q.length} 项）：`);
+  q.forEach((w, i) => log(`  ${i + 1}. [${tierName[w.tier] || w.tier}] ${w.workId} ×${w.qty}  ${w.label}`));
+
+  if (DRY_RUN) { log('\n[dry] 预演结束，未下发任何写命令'); cli.close(); return; }
+  if (!q.length) { log('队列为空，退出'); cli.close(); return; }
+
+  // 工位空闲：第一项用 start；其余用 queue_add 追加。工位占用：全部 queue_add 追加。
+  const occupied = !!(cli.save && cli.save.task);
+  for (let i = 0; i < q.length; i++) {
+    const w = q[i];
+    const cmd = (!occupied && i === 0)
+      ? { c:'start', workId:w.workId, quantity:w.qty }
+      : { c:'queue_add', workId:w.workId, quantity:w.qty, auto:true };
+    const r = await cli.task(cmd);
+    log(`  排入 ${cmd.c} ${w.workId} ×${w.qty}：${r.ok ? 'ok' : `fail(${r.message})`}`);
+    if (!r.ok) break;
+  }
+  log('\n已把百艺队列交给服务端，走位/回仓/离线衔接由服务端负责。');
+  const t = cli.save?.task;
+  log('当前工作：', t ? `${t.workId} ${t.completed ?? 0}/${t.quantity ?? '∞'}` : '（排队中）');
+  cli.close();
+})().catch(e => { console.error('[fatal]', e); process.exit(1); });

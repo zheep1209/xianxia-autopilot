@@ -1,0 +1,341 @@
+{
+  "capturedAt": 1797048140364,
+  "week": {
+    "key": 2971,
+    "startsAt": 1796590800000,
+    "endsAt": 1797195600000,
+    "participants": 872,
+    "production": 162201473400,
+    "productionTarget": 132933768840,
+    "hunt": 40677858,
+    "huntTarget": 22759239,
+    "uiProduction": 162201473.0,
+    "uiProductionTarget": 132933768.0,
+    "uiHunt": 40677.0,
+    "uiHuntTarget": 22759.0
+  },
+  "dailyOrders": [
+    {
+      "id": "order:20799:0",
+      "day": 20799,
+      "patron": "丹坊",
+      "level": 1,
+      "itemId": "spirit_grass",
+      "quantity": 60,
+      "stones": 240
+    },
+    {
+      "id": "order:20799:1",
+      "day": 20799,
+      "patron": "器坊",
+      "level": 1,
+      "itemId": "pine_log",
+      "quantity": 60,
+      "stones": 240
+    },
+    {
+      "id": "order:20799:2",
+      "day": 20799,
+      "patron": "膳堂",
+      "level": 1,
+      "itemId": "crucian",
+      "quantity": 60,
+      "stones": 240
+    },
+    {
+      "id": "order:20799:3",
+      "day": 20799,
+      "patron": "丹坊",
+      "level": 15,
+      "itemId": "essence_pill",
+      "quantity": 9,
+      "stones": 486
+    },
+    {
+      "id": "order:20799:4",
+      "day": 20799,
+      "patron": "器坊",
+      "level": 15,
+      "itemId": "iron_ingot",
+      "quantity": 14,
+      "stones": 420
+    },
+    {
+      "id": "order:20799:5",
+      "day": 20799,
+      "patron": "膳堂",
+      "level": 15,
+      "itemId": "spirit_carp_soup",
+      "quantity": 13,
+      "stones": 546
+    },
+    {
+      "id": "order:20799:6",
+      "day": 20799,
+      "patron": "丹坊",
+      "level": 30,
+      "itemId": "red_reishi",
+      "quantity": 43,
+      "stones": 774
+    },
+    {
+      "id": "order:20799:7",
+      "day": 20799,
+      "patron": "器坊",
+      "level": 30,
+      "itemId": "bamboo",
+      "quantity": 43,
+      "stones": 774
+    },
+    {
+      "id": "order:20799:8",
+      "day": 20799,
+      "patron": "膳堂",
+      "level": 30,
+      "itemId": "silver_trout",
+      "quantity": 43,
+      "stones": 774
+    },
+    {
+      "id": "order:20799:9",
+      "day": 20799,
+      "patron": "丹坊",
+      "level": 45,
+      "itemId": "spirit_gathering_pill",
+      "quantity": 19,
+      "stones": 1178
+    },
+    {
+      "id": "order:20799:10",
+      "day": 20799,
+      "patron": "器坊",
+      "level": 45,
+      "itemId": "ancient_sandalwood",
+      "quantity": 38,
+      "stones": 1520
+    },
+    {
+      "id": "order:20799:11",
+      "day": 20799,
+      "patron": "膳堂",
+      "level": 45,
+      "itemId": "inkscale_fish",
+      "quantity": 38,
+      "stones": 1520
+    },
+    {
+      "id": "order:20799:12",
+      "day": 20799,
+      "patron": "丹坊",
+      "level": 60,
+      "itemId": "golden_core_mana_pill",
+      "quantity": 17,
+      "stones": 2380
+    },
+    {
+      "id": "order:20799:13",
+      "day": 20799,
+      "patron": "器坊",
+      "level": 60,
+      "itemId": "geng_gold_ingot",
+      "quantity": 6,
+      "stones": 2052
+    },
+    {
+      "id": "order:20799:14",
+      "day": 20799,
+      "patron": "膳堂",
+      "level": 60,
+      "itemId": "cloud_fish_lotus_soup",
+      "quantity": 8,
+      "stones": 1920
+    },
+    {
+      "id": "order:20799:15",
+      "day": 20799,
+      "patron": "膳堂",
+      "level": 60,
+      "itemId": "lotus_cloudscale_congee",
+      "quantity": 6,
+      "stones": 2100
+    }
+  ],
+  "weeklyMenu": [
+    {
+      "id": "menu:2971:0:hand_pulled_mutton",
+      "tier": 0,
+      "level": 1,
+      "itemId": "hand_pulled_mutton",
+      "quantity": 27,
+      "stones": 594,
+      "reputation": 10
+    },
+    {
+      "id": "menu:2971:1:hardbone_carp_soup",
+      "tier": 1,
+      "level": 15,
+      "itemId": "hardbone_carp_soup",
+      "quantity": 35,
+      "stones": 1190,
+      "reputation": 20
+    },
+    {
+      "id": "menu:2971:2:charcoal_jade_eel",
+      "tier": 2,
+      "level": 30,
+      "itemId": "charcoal_jade_eel",
+      "quantity": 16,
+      "stones": 2144,
+      "reputation": 30
+    },
+    {
+      "id": "menu:2971:3:fog_catfish_pot",
+      "tier": 3,
+      "level": 45,
+      "itemId": "fog_catfish_pot",
+      "quantity": 16,
+      "stones": 3040,
+      "reputation": 40
+    },
+    {
+      "id": "menu:2971:4:cloud_fish_lotus_soup",
+      "tier": 4,
+      "level": 60,
+      "itemId": "cloud_fish_lotus_soup",
+      "quantity": 16,
+      "stones": 3648,
+      "reputation": 50
+    }
+  ],
+  "blessings": [
+    {
+      "id": "weekly:2971:production",
+      "source": "weekly",
+      "label": "百艺共修赐福",
+      "xpPercent": 2,
+      "startsAt": 1796970706611,
+      "expiresAt": 1797195600000
+    },
+    {
+      "id": "weekly:2971:hunt",
+      "source": "weekly",
+      "label": "除妖共修赐福",
+      "xpPercent": 2,
+      "startsAt": 1796859656446,
+      "expiresAt": 1797195600000
+    },
+    {
+      "id": "rotation:499180",
+      "source": "rotation",
+      "label": "百艺机缘",
+      "xpPercent": 5,
+      "startsAt": 1797048000000,
+      "expiresAt": 1797051600000
+    },
+    {
+      "id": "rotation:499181",
+      "source": "rotation",
+      "label": "百艺机缘",
+      "xpPercent": 5,
+      "startsAt": 1797051600000,
+      "expiresAt": 1797055200000
+    },
+    {
+      "id": "rotation:499182",
+      "source": "rotation",
+      "label": "百艺机缘",
+      "xpPercent": 5,
+      "startsAt": 1797055200000,
+      "expiresAt": 1797058800000
+    },
+    {
+      "id": "rotation:499183",
+      "source": "rotation",
+      "label": "百艺机缘",
+      "xpPercent": 5,
+      "startsAt": 1797058800000,
+      "expiresAt": 1797062400000
+    },
+    {
+      "id": "rotation:499184",
+      "source": "rotation",
+      "label": "百艺机缘",
+      "xpPercent": 5,
+      "startsAt": 1797062400000,
+      "expiresAt": 1797066000000
+    }
+  ],
+  "worldAltar": {
+    "segments": [
+      {
+        "day": 20799,
+        "tier": 3,
+        "startsAt": 1797048023918,
+        "expiresAt": 1797059396934
+      }
+    ],
+    "marks": [],
+    "honors": [
+      {
+        "day": 20799,
+        "litBy": "沈白兰",
+        "raisedBy": {
+          "name": "沈白兰",
+          "tier": 3
+        }
+      }
+    ]
+  },
+  "personalFromSave": {
+    "sectTally": {
+      "20799": {
+        "herbalism": 6000,
+        "woodcutting": 6000,
+        "alchemy": 6000,
+        "meditation": 1784851,
+        "kills": 6,
+        "hunt:earth": 2,
+        "hunt:wood": 4
+      }
+    },
+    "workHistory": [
+      {
+        "workId": "gather_spirit_grass",
+        "workedMs": 12907,
+        "cycles": 2,
+        "stones": 0
+      },
+      {
+        "workId": "cut_pine",
+        "workedMs": 22554,
+        "cycles": 2,
+        "stones": 0
+      },
+      {
+        "workId": "brew_qi_pill",
+        "workedMs": 18122,
+        "cycles": 1,
+        "stones": 0
+      },
+      {
+        "workId": "hunt_t_meadow_east",
+        "workedMs": 94297,
+        "cycles": 5,
+        "stones": 9
+      },
+      {
+        "workId": "hunt_t_meadow_east",
+        "workedMs": 46484,
+        "cycles": 0,
+        "stones": 0
+      },
+      {
+        "workId": "hunt_t_mud_valley",
+        "workedMs": 60006,
+        "cycles": 1,
+        "stones": 2
+      }
+    ],
+    "storage": {}
+  }
+}

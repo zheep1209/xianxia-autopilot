@@ -1,0 +1,40 @@
+# ---- 凭据：绝对不进版本库 ----
+full_cred.json
+guest_cred.json
+login_full.js
+*.token
+*.secret
+auto-tools/full_cred.json
+auto-tools/guest_cred.json
+
+# ---- 逆向素材：能重新抓，不值得进库（每个 3MB 左右） ----
+index-*.js
+index_latest.html
+island-chores-*.js
+island-sky-*.js
+island-files-*.js
+phaser-*.js
+react-*.js
+rolldown-runtime-*.js
+server.browser-*.js
+homestead-*.js
+!auto-tools/homestead-materials-Dqy3WU_R.js
+
+# ---- 运行时产物 ----
+auto-tools/_logs/
+auto-tools/server_pid.txt
+auto-tools/.bounty_mark.json
+*.log
+*.tmp
+
+# ---- 抓包快照（体积大、含账号数据） ----
+full_capture.json
+ws_capture.json
+full_probe_raw.js
+guest_probe_raw.js
+
+# ---- 系统 ----
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini

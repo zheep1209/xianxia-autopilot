@@ -1,0 +1,24 @@
+'use strict';
+process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
+const { GameClient } = require('./game_client.js');
+const DAY_MS = 864e5, EE = 108e5;
+const gameDay = t => Math.floor((t + EE) / DAY_MS);
+(async () => {
+  const cli = new GameClient();
+  await cli.connect();
+  if (!cli.save) await cli.waitSave(30000);
+  const s = cli.save || {};
+  const now = cli.serverTime || Date.now();
+  console.log('服务端时间:', new Date(now).toISOString(), '| 今日游戏日:', gameDay(now));
+  console.log('\n=== 猎令 bounties ===');
+  console.log('day=', s.bounties?.day, 'bonus=', s.bounties?.bonus);
+  console.log(JSON.stringify(s.bounties?.entries, null, 1));
+  console.log('\n=== 望仙镇委托 quests.orders ===');
+  console.log(JSON.stringify(s.quests?.orders));
+  console.log('\n=== 每日历练 quests.daily ===');
+  console.log(JSON.stringify(s.quests?.daily?.entries));
+  console.log('\n=== 周常 quests.weekly ===');
+  console.log(JSON.stringify(s.quests?.weekly?.entries));
+  console.log('\n=== bossRewards ===', JSON.stringify(s.bossRewards));
+  cli.close();
+})().catch(e => { console.error('[fatal]', e); process.exit(1); });

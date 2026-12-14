@@ -1,0 +1,1 @@
+var e=`/assets/homestead-materials-BzF0FyRr.png`;export{e as t};
